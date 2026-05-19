@@ -6,7 +6,6 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 find_package(Threads REQUIRED)
 find_package(nlohmann_json REQUIRED)
-find_package(ixwebsocket REQUIRED)
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(STATGRAB REQUIRED libstatgrab)
 find_package(Boost REQUIRED COMPONENTS system)
@@ -24,7 +23,6 @@ target_link_libraries(${PROJECT_NAME}
     PRIVATE
         Threads::Threads
         nlohmann_json::nlohmann_json
-        ixwebsocket::ixwebsocket
         Boost::system
         ${STATGRAB_LIBRARIES}
 )
