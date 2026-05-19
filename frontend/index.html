@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Monitoring</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>PC Monitoring</h1>
+        <div id="status" class="status offline">OFFLINE</div>
+        
+        <div class="metrics">
+            <div class="card">
+                <h2>CPU</h2>
+                <p>User: <span id="cpu-user">0</span>%</p>
+                <p>Kernel: <span id="cpu-kernel">0</span>%</p>
+                <p>Idle: <span id="cpu-idle">0</span>%</p>
+            </div>
+            
+            <div class="card">
+                <h2>RAM</h2>
+                <p>Used: <span id="ram-used">0</span> МБ</p>
+                <p>Free: <span id="ram-free">0</span> МБ</p>
+                <p>Cash: <span id="ram-cache">0</span> МБ</p>
+                <p>Total: <span id="ram-total">0</span> МБ</p>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
