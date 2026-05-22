@@ -83,7 +83,8 @@ int PCMonitoring::run() {
         }
     });
     global_broadcast_thread.detach();
-    std::system("xdg-open http://127.0.0.1:8080 2</dev/null");
+    std::cout<<"server running on http://127.0.0.1:8080\n";
+    //std::system("xdg-open http://127.0.0.1:8080 2</dev/null");//i will never do it again
 
     app.port(8080).bindaddr("0.0.0.0").multithreaded().run();
 
