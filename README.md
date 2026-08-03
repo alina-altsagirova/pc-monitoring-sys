@@ -1,4 +1,3 @@
-# pc-monitoring-sys
 # PC Monitoring System
 
 A lightweight system monitoring application with a C++ backend and a TypeScript frontend, utilizing WebSockets for real-time data transfer.
@@ -24,13 +23,7 @@ Ensure you have the following installed on your system:
 
 ## Getting Started
 
-### 1. Clone the Repository
-```bash
-git https://github.com/alina-altsagirova/pc-monitoring-sys.git
-cd pc_monitoryng_sys
-```
-
-### 2. Build the Project
+### Build the Project
 The CMake configuration automatically compiles the TypeScript frontend and copies the assets during the build process.
 
 ```bash
